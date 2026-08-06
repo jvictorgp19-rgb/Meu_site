@@ -1,0 +1,79 @@
+header {
+    text-align: center;/*alinhar texto*/
+    padding: 60px 20px;/*espaço interno entre o conteúdo de um elemento e
+    sua borda*/
+    display:flex; 
+    flex-direction: column;
+    gap: 10px;
+}
+
+header h1, header p {
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    
+}
+
+h1 {
+    color: red;
+}
+
+h2 {
+    color: blue;
+}
+
+h3 {
+    color:  red;
+
+
+}
+
+nav ul {
+    background-color: #1e1e1e;
+    display: flex;/*como sera redenrizado*/
+    list-style: none;/*removendo as bolinhas de listas*/
+    gap: 20px;/*espaço entre linhas e colunas*/
+    padding: 20px;/*espaço interno entre o conteúdo de um elemento e sua borda*/
+}
+
+a {
+    color: white;
+    background-color: darkred;
+    text-decoration: none;/*tirar os sublinhados dos links*/
+    padding: 5px 5px;/*espaço interno entre o conteúdo de um elemento e
+    sua borda*/
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+footer {
+    text-align: center;/*alinhar texto*/
+    padding: 30px 20px;/*espaço interno entre o conteúdo de um elemento e
+    sua borda*/
+}
+
+@media (max-width: 768px) {
+    
+    /* Aqui dentro você altera o CSS só para quando for celular */
+    
+    body {
+        padding: 10px; /* Reduz margens externas */
+    }
+
+    header h1 {
+        font-size: 24px; /* Diminui o tamanho do nome José Victor */
+    }
+
+    nav ul {
+        flex-direction: column; /* Em vez dos botões do menu ficarem lado a lado, eles ficam um embaixo do outro */
+        gap: 10px;
+    }
+
+    a {
+        width: 100%; /* Faz os botões ocuparem a largura total da tela para facilitar o toque com o dedo */
+        text-align: center;
+    }
+}
